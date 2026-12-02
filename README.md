@@ -31,3 +31,9 @@ result    no such trip
 
 Hares plan nothing. They leave from wherever they are sitting.
 -->
+
+<!-- ❄
+  24 Dec, 23:49
+  Presents are built output too. Nothing in the box is edited by hand:
+  to change one, open a letter against the workshop.
+-->
