@@ -23,15 +23,6 @@ This directory is **built output**. Nobody edits it by hand.
 - `/.well-known/` is not here. App Links and Apple's association file are
   verified per domain, so they live at the root site.
 
-<!--
-GET /loco-share/t/hare           404
-body      index.html, byte for byte
-the app   boots and looks for a trip called "hare"
-result    no such trip
-
-Hares plan nothing. They leave from wherever they are sitting.
--->
-
 <details><summary>❄</summary>
 
 <img src=".github/egg/xmas.svg" width="100%" alt="24 Dec, 23:49
