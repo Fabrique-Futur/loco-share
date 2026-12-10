@@ -23,6 +23,10 @@ This directory is **built output**. Nobody edits it by hand.
 - `/.well-known/` is not here. App Links and Apple's association file are
   verified per domain, so they live at the root site.
 
+---
+
+## Easter egg
+
 <img src=".github/egg/xmas.svg" width="100%" alt="24 Dec, 23:49
   Presents are built output too. Nothing in the box is edited by hand:
   to change one, open a letter against the workshop.">
