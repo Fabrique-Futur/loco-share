@@ -30,3 +30,12 @@ This directory is **built output**. Nobody edits it by hand.
 <img src=".github/egg/xmas.svg" width="100%" alt="24 Dec, 23:49
   Presents are built output too. Nothing in the box is edited by hand:
   to change one, open a letter against the workshop.">
+
+---
+
+<p align="center">
+  <a href="https://zaitsew.com"><img src=".github/made-by.svg" width="100%" alt="Designed and built by Ivan Zaitsew, founder of Fabrique Futur"></a>
+</p>
+<p align="center">
+  <a href="https://github.com/zaitsew">github.com/zaitsew</a> · <a href="https://zaitsew.com">zaitsew.com</a> · <a href="https://fafutur.com">fafutur.com</a>
+</p>
