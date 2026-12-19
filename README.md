@@ -1,4 +1,5 @@
-# fabrique-futur.github.io/loco-share
+<!-- Pictures: docs/readme/spec.json, drawn by readme-kit. Do not edit the SVGs by hand. -->
+<picture><source media="(prefers-color-scheme: dark)" srcset="docs/readme/hero-dark.svg"><img src="docs/readme/hero-light.svg" alt="Loco Share. The old web copy of the Loco app. A frozen GitHub Pages build of the Loco web app. New links live at loco.fabriquefutur.com. Parked, web." width="100%"></picture>
 
 **Status: frozen since 2026-09-12. Superseded by <https://loco.fabriquefutur.com>.**
 
