@@ -24,6 +24,10 @@ This directory is **built output**. Nobody edits it by hand.
 - `/.well-known/` is not here. App Links and Apple's association file are
   verified per domain, so they live at the root site.
 
+## Contributing and security
+
+This repo is frozen and takes no changes: see [CONTRIBUTING.md](CONTRIBUTING.md). To report a vulnerability privately, see [SECURITY.md](SECURITY.md).
+
 ## Licence
 
 Proprietary, Fabrique Futur. All rights reserved.
