@@ -23,6 +23,10 @@ This directory is **built output**. Nobody edits it by hand.
 - `/.well-known/` is not here. App Links and Apple's association file are
   verified per domain, so they live at the root site.
 
+## Licence
+
+Proprietary, Fabrique Futur. All rights reserved.
+
 ---
 
 ## Easter egg
