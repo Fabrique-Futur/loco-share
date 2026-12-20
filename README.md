@@ -28,7 +28,7 @@ This directory is **built output**. Nobody edits it by hand.
 Proprietary, Fabrique Futur. All rights reserved.
 
 <details>
-<summary>🎄</summary>
+<summary>🎄 <b>23:49. Do not edit what is in the box</b></summary>
 
 <img src=".github/egg/xmas.svg" width="100%" alt="24 Dec, 23:49
   Presents are built output too. Nothing in the box is edited by hand:
